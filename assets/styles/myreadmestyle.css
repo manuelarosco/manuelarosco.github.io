@@ -1,7 +1,23 @@
-* {  
-    background-color:rgb(149, 108, 120);
-    font-family: 'Times New Roman', Times, serif;
-    color:rgb(71, 36, 46);
-    font-size: 19px;
-    text-align: right;
+* {
+    box-sizing: border-box;
+   
+    }
+
+
+@font-face {
+    font-family: "TheSeasons";
+    src: url("../The-Seasons.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
 }
+
+body {
+    margin: 10px;
+    padding: 0;
+    background-color:rgb(255, 255, 255);
+    font-family: "TheSeasons", sans-serif;
+    
+}
+
+
+
