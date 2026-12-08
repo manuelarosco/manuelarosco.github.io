@@ -1,0 +1,215 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: "TheSeasons";
+    src: url("./fonts/The-Seasons.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #2C2E33;
+    background-color: #FFFFFF;
+    line-height: 1.65;
+    overflow-x: hidden;
+}
+
+/* Header */
+
+.header-container {
+  display: flex;
+  gap: 20px;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.header-column {
+  flex: 1;
+  padding: 20px;
+}
+
+.header {
+    background-color: rgba(132, 94, 107, 0.51);
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid rgba(76, 54, 61, 0.7);
+}
+
+.profile-pic {
+    width: 70%;
+    height: auto;
+    object-fit: cover;
+    justify-content: left;
+    border-radius: 100%;
+    box-shadow: 0 8px 20px rgba(92, 29, 36, 0.15);
+    display: block;
+    border: 1px solid rgba(76, 54, 61, 0.7);
+
+}
+
+.header h1 {
+    font-family: "TheSeasons", sans-serif;
+    font-size: 2.8rem;
+    color: #302d2f;
+    line-height: 1.2;
+    text-align: right;
+}
+
+.bio-short {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+    color: #302d2f;
+    text-align: right;
+}
+
+.contact-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: right;
+    gap: 0.75rem;
+}
+
+.pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem 1.35rem;
+    color: #302d2f;
+    transition: all 0.2s ease;
+}
+
+.pill-btn:hover {
+    color: #FFFFFF;
+}
+
+/* Content */
+
+.content {
+    max-width: 70rem;
+    margin: 0 auto;
+    padding: 3rem;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.column {
+  flex: 1;
+  padding: 20px;
+  background-color: rgba(132, 94, 107, 0.281);
+  border-radius: 10px;
+  border: 1px solid rgba(76, 54, 61, 0.7);
+}
+
+.section {
+    margin-bottom: 1.5rem;
+    
+}
+
+.section h2 {
+    font-family: "TheSeasons", serif;
+    font-size: 1.85rem;
+    color: #302d2f;
+    margin-bottom: 0.5rem;
+}
+
+.section p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: #302d2f;
+}
+
+a {
+    color: #302d2f;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: rgba(118, 54, 61, 0.7);
+}
+
+.skills {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid #EAE6E7;
+    color: #302d2f;
+    font-family: 'Inter', sans-serif;
+}
+
+.languages, .digital-skills {
+    font-family: "TheSeasons", sans-serif;
+}
+
+.entry-header h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #302d2f;
+    font-family: "TheSeasons", sans-serif;
+}
+
+.entry-meta {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #302d2f;
+}
+
+/* Project card */
+
+.project-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+    border: 1.5px solid #E5DFE1;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #302d2f;
+    transition: all 0.2s ease;
+}
+
+.project-card h4 {
+    font-size: 1.05rem;
+    margin-bottom: 0.2rem;
+    font-family: "TheSeasons", sans-serif;
+    color: #302d2f;
+
+}
+
+.project-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #302d2f;
+}
+
+.project-card:hover {
+    border-color: rgba(118, 54, 61, 0.7);
+    background-color: rgba(132, 94, 107, 0.408);
+}
+
+/* Footer */
+
+.site-footer {
+    background-color: rgba(132, 94, 107, 0.51);
+    text-align: center;
+    padding: 2.5rem 5%;
+    font-size: 0.95rem;
+    color: #302d2f;
+    font-family: "TheSeasons", sans-serif;
+    border-top: 1px solid rgba(76, 54, 61, 0.7);
+
+}
+
+.site-footer a {
+    font-weight: 600;
+    margin-left: 0.4rem;
+    font-family: "TheSeasons", sans-serif;
+}

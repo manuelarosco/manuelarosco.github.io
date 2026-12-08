@@ -1,0 +1,55 @@
+
+/* Media queries for smaller screens*/
+
+@media (max-width: 700px) {
+
+    .header-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header h1 {
+        font-size: 2.1rem;
+        text-align: center;
+    }
+
+    .bio-short {
+        font-size: 0.95rem;
+        text-align: center;
+    }
+
+    .contact-pills {
+        justify-content: center;
+    }
+
+    .profile-pic {
+        width: 250px;
+        height: auto;
+    }
+
+    .content {
+        padding-top: 1.5rem;
+        padding: 0.5rem;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .column {
+        padding: 1rem;
+        border: none;
+    }
+
+    .section h2 {
+        font-size: 1.5rem;
+        text-align: left;
+        white-space: nowrap;
+    }
+
+    .entry-header {
+        flex-direction: column;
+        gap: 0.15rem;
+    }
+
+}
