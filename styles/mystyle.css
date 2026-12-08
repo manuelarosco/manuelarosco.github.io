@@ -6,7 +6,7 @@
 
 @font-face {
     font-family: "TheSeasons";
-    src: url("./fonts/The-Seasons.ttf") format("truetype");
+    src: url("../fonts/The-Seasons.ttf") format("truetype");
     font-weight: normal;
     font-style: normal;
 }
