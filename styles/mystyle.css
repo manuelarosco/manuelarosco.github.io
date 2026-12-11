@@ -14,7 +14,7 @@
 body {
     font-family: 'Inter', sans-serif;
     color: #2C2E33;
-    background-color: #FFFFFF;
+    background-color: #dcc4c4;
     line-height: 1.65;
     overflow-x: hidden;
 }
@@ -34,7 +34,7 @@ body {
 }
 
 .header {
-    background-color: rgba(132, 94, 107, 0.51);
+    background-image: url("../images/header.png");
     padding: 1rem;
     text-align: center;
     border-bottom: 1px solid rgba(76, 54, 61, 0.7);
@@ -48,14 +48,14 @@ body {
     border-radius: 100%;
     box-shadow: 0 8px 20px rgba(92, 29, 36, 0.15);
     display: block;
-    border: 1px solid rgba(76, 54, 61, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.7);
 
 }
 
 .header h1 {
     font-family: "TheSeasons", sans-serif;
     font-size: 2.8rem;
-    color: #302d2f;
+    color: #ffffff;
     line-height: 1.2;
     text-align: right;
 }
@@ -63,7 +63,7 @@ body {
 .bio-short {
     font-family: 'Inter', sans-serif;
     font-size: 1.05rem;
-    color: #302d2f;
+    color: #ffffff;
     text-align: right;
 }
 
@@ -79,12 +79,12 @@ body {
     align-items: center;
     gap: 0.45rem;
     padding: 0.55rem 1.35rem;
-    color: #302d2f;
+    color: #ffffff;
     transition: all 0.2s ease;
 }
 
 .pill-btn:hover {
-    color: #FFFFFF;
+    color: #565154;
 }
 
 /* Content */
@@ -116,18 +116,19 @@ body {
 .section h2 {
     font-family: "TheSeasons", serif;
     font-size: 1.85rem;
-    color: #302d2f;
+    text-decoration: underline;
+    color: #565154;
     margin-bottom: 0.5rem;
 }
 
 .section p {
     margin-bottom: 1rem;
     font-size: 1rem;
-    color: #302d2f;
+    color: #565154;
 }
 
 a {
-    color: #302d2f;
+    color: #565154;
     text-decoration: underline;
     text-underline-offset: 3px;
     transition: color 0.2s ease;
@@ -141,7 +142,7 @@ a:hover {
     margin-top: 1.25rem;
     padding-top: 1rem;
     border-top: 1px solid #EAE6E7;
-    color: #302d2f;
+    color: #565154;
     font-family: 'Inter', sans-serif;
 }
 
@@ -152,14 +153,14 @@ a:hover {
 .entry-header h4 {
     font-size: 1.1rem;
     font-weight: 600;
-    color: #302d2f;
+    color: #565154;
     font-family: "TheSeasons", sans-serif;
 }
 
 .entry-meta {
     font-size: 0.85rem;
     font-weight: 500;
-    color: #302d2f;
+    color: #565154;
 }
 
 /* Project card */
@@ -172,7 +173,7 @@ a:hover {
     border: 1.5px solid #E5DFE1;
     border-radius: 12px;
     text-decoration: none;
-    color: #302d2f;
+    color: #565154;
     transition: all 0.2s ease;
 }
 
@@ -180,14 +181,14 @@ a:hover {
     font-size: 1.05rem;
     margin-bottom: 0.2rem;
     font-family: "TheSeasons", sans-serif;
-    color: #302d2f;
+    color: #565154;
 
 }
 
 .project-card p {
     margin: 0;
     font-size: 0.9rem;
-    color: #302d2f;
+    color: #565154;
 }
 
 .project-card:hover {
@@ -202,7 +203,7 @@ a:hover {
     text-align: center;
     padding: 2.5rem 5%;
     font-size: 0.95rem;
-    color: #302d2f;
+    color: #565154;
     font-family: "TheSeasons", sans-serif;
     border-top: 1px solid rgba(76, 54, 61, 0.7);
 
